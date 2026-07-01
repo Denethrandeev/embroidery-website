@@ -967,3 +967,105 @@ footer {
 .footer-brand-wrap .footer-brand {
   margin-bottom: 0;
 }
+
+/* ---------- mobile nav menu ---------- */
+.nav-toggle {
+  display: none;
+}
+
+@media(max-width: 880px) {
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: rgba(246, 240, 230, 0.98);
+    backdrop-filter: blur(15px);
+    padding: 120px 40px;
+    gap: 28px;
+    box-shadow: -10px 0 35px rgba(44,36,31,0.08);
+    transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 99;
+  }
+  
+  .nav-links.active {
+    right: 0;
+  }
+  
+  .nav-links a {
+    color: var(--ink-soft) !important;
+    font-size: 1.1rem;
+    font-weight: 500;
+    width: fit-content;
+    padding-bottom: 0;
+  }
+  
+  .nav-links a::after {
+    display: none;
+  }
+  
+  .nav-links a.active {
+    color: var(--maroon) !important;
+  }
+  
+  .nav-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 101;
+    padding: 8px;
+    width: 36px;
+    height: 36px;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+  }
+  
+  .nav-toggle:hover {
+    background: rgba(251, 247, 239, 0.08);
+  }
+  
+  .nav.scrolled .nav-toggle:hover {
+    background: rgba(108, 31, 48, 0.04);
+  }
+  
+  .nav-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background-color: var(--paper);
+    transition: all 0.35s ease;
+  }
+  
+  .nav.scrolled .nav-toggle span {
+    background-color: var(--ink-soft);
+  }
+  
+  /* Toggle transformation to X */
+  .nav-toggle.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  
+  .nav-toggle.active span:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  
+  .nav-toggle.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+  
+  /* Adjust nav layout on mobile */
+  .nav-cta {
+    margin-left: auto;
+    margin-right: 12px;
+    font-size: 0.68rem;
+    padding: 8px 16px;
+  }
+}
