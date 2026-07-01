@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Collections — Anisha Hand Embroidered Works</title>
+  <meta name="description" content="Explore our hand-embroidered collections including curtains, bedding, cushion covers, and table khadis, all stitched entirely by hand.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Marcellus&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-services">
+  <!-- Khadi texture overlay -->
+  <div class="linen-texture" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="nav" id="nav">
+      <a href="index.html" class="nav-logo" aria-label="Anisha Home">
+        <img src="img/logo.jpg" alt="Anisha Logo" class="nav-logo-img">
+        <span>Anisha</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="service.html" class="active">Services</a>
+        <a href="team.html">The Artisans</a>
+        <a href="testimonial.html">Reviews</a>
+      </div>
+      <a href="contact.html" class="nav-cta">Write to Us</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" style="height: 60vh; min-height: 480px;">
+    <div class="hero-bg" style="background-image: url('img/gallery_8.jpg'); filter: brightness(0.68);"></div>
+    <div class="hero-bg-overlay"></div>
+    <canvas class="scene-canvas" id="sceneCanvas" aria-hidden="true"></canvas>
+    
+    <div class="hero-copy reveal">
+      <div class="label" style="color: #caa15f;">Our Collections</div>
+      <h1 style="font-size: clamp(2.2rem, 5vw, 4rem);">Stitched without compromise</h1>
+      <p class="hero-text" style="max-width: 680px; margin: 0 auto;">From sheer khadi drapes to heirloom bedding, every thread is laid by hand to create tactile, unique home textiles.</p>
+    </div>
+  </section>
+
+  <!-- Curtains Collection -->
+  <section class="legacy" id="curtains" style="padding-bottom: 70px;">
+    <div class="section-inner">
+      <div class="legacy-grid">
+        <div class="legacy-frame reveal">
+          <div class="img-main">
+            <img src="img/gallery_2.jpg?v=2" alt="Exquisite embroidery detailing on khadi curtains">
+          </div>
+        </div>
+        <div class="legacy-text reveal reveal-delay-1">
+          <div class="label" style="margin-bottom:12px;">Collection 01</div>
+          <h2>Bespoke khadi curtains &amp; sheers</h2>
+          <p>Our curtains are designed to frame the window, filtering light through hand-selected natural fabrics. We offer sheer curtains, heavy khadi curtains, and layered combinations, all featuring subtle borders, leaf panels, or intricate botanical embroidery panels.</p>
+          <p>Every set is hemmed, weighted, and finished entirely by hand to ensure the fabric hangs with a classic, heavy drape. We pair base fabrics like raw organic khadi and fine sheer cotton with custom embroidery patterns tailored to the lighting of your room.</p>
+          <a href="contact.html" class="btn btn-outline-dark" style="margin-top: 20px;">Request a Swatch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bedding Collection -->
+  <section class="legacy" id="bedding" style="background: var(--linen); padding-top: 70px; padding-bottom: 70px;">
+    <div class="section-inner">
+      <div class="legacy-grid" style="grid-template-columns: 0.9fr 1.1fr;">
+        <div class="legacy-text reveal" style="grid-column: 1;">
+          <div class="label" style="margin-bottom:12px;">Collection 02</div>
+          <h2>Heirloom bedding &amp; duvet sets</h2>
+          <p>Stitched on exceptionally soft, high-thread-count cotton and pure weavers' khadi, our bedding sets are designed to last for generations. Each set includes sheet sets, pillowcases, and duvet covers finished with detailed hemstitch borders and custom initials or crests.</p>
+          <p>The motifs are inspired by historical patterns and native flora, rendered with a delicate, fine stitch that feels flat and comfortable against the skin. We customize sizes to fit standard or custom dimensions.</p>
+          <a href="contact.html" class="btn btn-outline-dark" style="margin-top: 20px;">Discuss Bedding Sizes</a>
+        </div>
+        <div class="legacy-frame reveal reveal-delay-1" style="grid-column: 2; @media(max-width: 880px) { grid-column: 1; }">
+          <div class="img-main">
+            <img src="img/gallery_1.jpg?v=2" alt="Delicate vine embroidery on white bedding sheets">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cushions & Accent Pieces -->
+  <section class="legacy" id="cushions" style="padding-top: 70px; padding-bottom: 70px;">
+    <div class="section-inner">
+      <div class="legacy-grid">
+        <div class="legacy-frame reveal">
+          <div class="img-main">
+            <img src="img/gallery_3.jpg?v=2" alt="Hand-stitched motif cushion cover detail">
+          </div>
+        </div>
+        <div class="legacy-text reveal reveal-delay-1">
+          <div class="label" style="margin-bottom:12px;">Collection 03</div>
+          <h2>Embroidered cushion covers</h2>
+          <p>Our cushion covers are designed as accents to tie a room's palette together. Embroidered on thick, textured raw khadi or silk, they feature rich, layered botanical motifs or bold geometric hand-stitching.</p>
+          <p>We finish each cover with concealed fabric zippers and hand-rolled khadi piping, ensuring a clean, tailored finish on every side. Available in standard square and bolster sizes, or custom dimensions.</p>
+          <a href="contact.html" class="btn btn-outline-dark" style="margin-top: 20px;">View Cushion Motifs</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Table Khadis -->
+  <section class="legacy" id="table" style="background: var(--linen); padding-top: 70px;">
+    <div class="section-inner">
+      <div class="legacy-grid" style="grid-template-columns: 0.9fr 1.1fr;">
+        <div class="legacy-text reveal" style="grid-column: 1;">
+          <div class="label" style="margin-bottom:12px;">Collection 04</div>
+          <h2>Table runners, runners &amp; napkins</h2>
+          <p>Our table khadis bring a sense of celebration and craft to daily dining. From long, formal table runners featuring continuous embroidered leaf borders to small, monogrammed cocktail napkins, every piece is made with stain-resistant, pre-shrunk khadi.</p>
+          <p>We offer sets of matching runners, placemats, and napkins, or custom pieces designed to match the dimensions and color scheme of your dining table.</p>
+          <a href="contact.html" class="btn btn-outline-dark" style="margin-top: 20px;">Discuss Table Khadis</a>
+        </div>
+        <div class="legacy-frame reveal reveal-delay-1" style="grid-column: 2; @media(max-width: 880px) { grid-column: 1; }">
+          <div class="img-main">
+            <img src="img/gallery_4.jpg?v=2" alt="Floral embroidery runner on a table">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Commission Process -->
+  <section class="craft" id="process">
+    <div class="section-inner">
+      <div class="kicker center"><span class="label">Bespoke</span></div>
+      <h2 class="section-title center reveal">The commission process</h2>
+      <p class="section-lede center reveal reveal-delay-1">How we translate your space and style into custom hand embroidery.</p>
+      
+      <div class="craft-grid">
+        <div class="craft-item reveal">
+          <span class="craft-num">Step 01</span>
+          <h3>Consultation</h3>
+          <p>We discuss the dimensions, lighting, and general palette of your room. You share photos or interior design swatches to guide the motif selection.</p>
+        </div>
+        <div class="craft-item reveal reveal-delay-1">
+          <span class="craft-num">Step 02</span>
+          <h3>Design &amp; Dyeing</h3>
+          <p>We sketch custom motif options and match base khadi fabrics. Our dye master custom-dyes silk and cotton threads to fit your palette perfectly.</p>
+        </div>
+        <div class="craft-item reveal reveal-delay-2">
+          <span class="craft-num">Step 03</span>
+          <h3>Hand Embroidery</h3>
+          <p>The design is transferred to the fabric by hand using a traditional carbon layout, and our artisans begin the slow, precise handwork.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta" id="cta">
+    <div class="cta-bg"></div>
+    <div class="cta-content">
+      <div class="label" style="color:#caa15f;margin-bottom:18px;">Start a Commission</div>
+      <h2 class="reveal">Bring hand embroidery home</h2>
+      <p class="reveal reveal-delay-1">Tell us about your room and we'll match a motif, khadi and palette from the Anisha workshop.</p>
+      <div class="hero-actions reveal reveal-delay-2">
+        <a href="contact.html" class="btn btn-solid">Commission a Piece</a>
+        <a href="tel:+918075600774" class="btn btn-outline">Call the Studio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-wrap">
+          <img src="img/logo.jpg" alt="Anisha Logo" class="footer-logo-img">
+          <span class="footer-brand">Anisha</span>
+        </div>
+        <p>Hand embroidered curtains, bedding, cushions, and table khadi — worked by a workshop of over thirty artisans for more than a decade.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/she_leads_by_anisha2025?igsh=MTluY2Y1dzhxeTllOQ==" class="footer-social-link" target="_blank" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/share/1DDFmatB2m/" class="footer-social-link" target="_blank" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.324v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+          </a>
+          <a href="https://wa.me/918075600774?text=Hello%20Anisha%20Hand%20Embroidered%20Works%2C%20I%20would%20like%20to%20discuss%20a%20custom%20commission." class="footer-social-link" target="_blank" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436.002 9.858-4.419 9.86-9.86.001-2.636-1.023-5.11-2.884-6.974C16.57 1.91 14.1 .887 11.467.887c-5.438 0-9.862 4.42-9.866 9.861-.001 1.762.478 3.486 1.39 5.01L1.93 22.125l6.474-1.691zM17.49 15.3c-.313-.156-1.854-.915-2.141-1.018-.287-.104-.497-.156-.706.156-.21.312-.811 1.018-.993 1.228-.182.21-.363.234-.676.078-1.566-.782-2.589-1.282-3.616-2.057-.866-.653-1.402-1.424-1.572-1.716-.17-.293-.018-.452.138-.607.14-.14.313-.364.47-.547.156-.182.21-.312.313-.52.104-.21.052-.39-.026-.547-.078-.156-.706-1.701-.967-2.331-.254-.61-.513-.526-.706-.526-.182 0-.39-.013-.597-.013-.207 0-.547.078-.833.39-.286.313-1.094 1.069-1.094 2.607 0 1.538 1.12 3.02 1.275 3.229.156.208 2.203 3.364 5.337 4.717.745.322 1.328.514 1.785.66.75.238 1.432.204 1.972.124.602-.09 1.854-.758 2.115-1.455.26-6.96.26-1.299.182-1.456-.078-.156-.293-.247-.607-.403z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Collections</h4>
+        <a href="service.html#curtains">Curtains</a>
+        <a href="service.html#bedding">Bedding</a>
+        <a href="service.html#cushions">Cushions</a>
+        <a href="service.html#table">Table Khadi</a>
+      </div>
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <a href="about.html">Our Story</a>
+        <a href="team.html">The Artisans</a>
+        <a href="testimonial.html">Reviews</a>
+      </div>
+      <div class="footer-col">
+        <h4>Reach Us</h4>
+        <a href="mailto:hello@anishaembroidery.com">hello@anishaembroidery.com</a>
+        <a href="tel:+918075600774">+91 80756 00774</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Anisha Hand Embroidered Works. All rights reserved.</span>
+      <span>Every piece stitched entirely by hand.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/918075600774?text=Hello%20Anisha%20Hand%20Embroidered%20Works%2C%20I%20would%20like%20to%20discuss%20a%20custom%20commission." class="whatsapp-float" target="_blank" aria-label="Message us on WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436.002 9.858-4.419 9.86-9.86.001-2.636-1.023-5.11-2.884-6.974C16.57 1.91 14.1 .887 11.467.887c-5.438 0-9.862 4.42-9.866 9.861-.001 1.762.478 3.486 1.39 5.01L1.93 22.125l6.474-1.691zM17.49 15.3c-.313-.156-1.854-.915-2.141-1.018-.287-.104-.497-.156-.706.156-.21.312-.811 1.018-.993 1.228-.182.21-.363.234-.676.078-1.566-.782-2.589-1.282-3.616-2.057-.866-.653-1.402-1.424-1.572-1.716-.17-.293-.018-.452.138-.607.14-.14.313-.364.47-.547.156-.182.21-.312.313-.52.104-.21.052-.39-.026-.547-.078-.156-.706-1.701-.967-2.331-.254-.61-.513-.526-.706-.526-.182 0-.39-.013-.597-.013-.207 0-.547.078-.833.39-.286.313-1.094 1.069-1.094 2.607 0 1.538 1.12 3.02 1.275 3.229.156.208 2.203 3.364 5.337 4.717.745.322 1.328.514 1.785.66.75.238 1.432.204 1.972.124.602-.09 1.854-.758 2.115-1.455.26-6.96.26-1.299.182-1.456-.078-.156-.293-.247-.607-.403z"/>
+    </svg>
+  </a>
+</body>
+</html>
