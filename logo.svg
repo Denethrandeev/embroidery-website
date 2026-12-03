@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="46" fill="#fbf7ef" stroke="#b88d4b" stroke-width="2"/>
+  <circle cx="50" cy="50" r="40" fill="none" stroke="#b88d4b" stroke-width="0.8"/>
+  <path d="M32 29c9-8 27-8 36 0M27 72c7 7 15 10 23 10s16-3 23-10" fill="none" stroke="#b88d4b" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="50" y="62" fill="#6c1f30" font-family="Georgia, serif" font-size="35" letter-spacing="-3" text-anchor="middle">EX</text>
+  <path d="m74 23 5 5m-6-4 3 3" fill="none" stroke="#6c1f30" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="50" cy="23" r="1.5" fill="#b88d4b"/>
+  <circle cx="50" cy="77" r="1.5" fill="#b88d4b"/>
+</svg>
